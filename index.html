@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <title>Campus Info Hub</title>
+    <script defer src="js/app.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <h1>Campus Info Hub</h1>
+
+    <!-- Navigation (relative URLs) -->
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="pages/library.html">Biblioteca</a> |
+        <a href="pages/cafeteria.html">Cantina</a> |
+        <a href="pages/events.html">Evenimente</a> |
+        
+        <!-- Absolute URL -->
+        <a href="https://www.github.com" target="_blank">GitHub</a>
+    </nav>
+
+    <h2>Lista resurse</h2>
+    <ul id="resource-list"></ul>
+
+    <h2>Filtrare: Doar locuri de studiu</h2>
+    <button onclick="filterStudy()">Vezi resurse pentru studiu</button>
+    <ul id="filtered-list"></ul>
+
+    <h2>Categorii (Tags)</h2>
+    <ul id="tag-list"></ul>
+
+</body>
+</html>
